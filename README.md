@@ -709,6 +709,7 @@ Related entries elsewhere in this section: the Feynman-0 Flash model, Intern-S2-
 ## Companies & landscape (eval / RL-environment market)
 
 - **[pavlovslist.com](https://pavlovslist.com/)** — <https://pavlovslist.com/> · *directory* — The RL-environment / eval startups directory ("for the RL-pilled").
+- **[RL environments market map](https://aidata.broker/best/rl-environments-market-map)** — AIData.Broker — <https://aidata.broker/best/rl-environments-market-map> · *directory* — Groups the companies that say on their own pages that they sell RL environments by the work the environments are for (coding, finance, computer use, science and more), the largest first by revenue, valuation or funding on record, each figure sourced on the company's page. Covers the large data companies as well as startups. 🆕 ⚠️ kept by a data broker, not a neutral party.
 - **Environment labs / RL-env companies** (the "environments are the new data" venture wave, via pavlovslist): **BenchFlow** (benchflow.ai — SkillsBench, ClawsBench, runtime), **Prime Intellect** (verifiers, Environments Hub), **HUD**, **Mechanize**, **Plato**, **AfterQuery**, **Halluminate**, **Surge AI**, **Scale**, **Mercor**.
 - **Prime Intellect** (`verifiers`, Florian Brand) · **Braintrust** · **Arize** (Phoenix/AX, OpenInference) · **Galileo** · **LangChain / LangSmith** (agentevals) · **Sierra** (τ-bench) · **Core Automation** (Kanav Garg) · **Epoch AI** (benchmark audits) · **METR** (autonomy/horizon) · **FutureHouse** (HLE audit) · **UK AISI** (Inspect).
 
